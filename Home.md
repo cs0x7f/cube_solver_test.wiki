@@ -1,5 +1,5 @@
 
-## Pruning table size
+# Pruning table size
 
 | Solver     | Size/MB |
 |------------|---------|
@@ -26,7 +26,7 @@
 | cubenp20   | 376.700 |
 | cubenp30   | 3013.60 |
 
-## Number of nodes visited
+# Number of nodes visited
 
 Average of 100 solves, in units of 1 million.
 
@@ -57,13 +57,13 @@ Average of 100 solves, in units of 1 million.
 | cubenp20   |  0.455  |  2.841  |  33.299 |          |
 | cubenp30   |  0.079  |  0.747  |   5.123 |  45.562  |
 
-## Single-thread average time per node
+# Single-thread average time per node
 
 Average of 100 solves, in units of 1 nanosecond.
 
 Please note that the following results are highly dependent on the executing environment.
 
-# Intel Core i7-10750H
+## Intel Core i7-10750H
 
 | Solver     | 15-move | 16-move | 17-move | inf-move |
 |------------|---------|---------|---------|----------|
