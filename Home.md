@@ -54,7 +54,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | h48h2      |  3.371  | 39.384  |         |          |
 | h48h6      |  0.249  |  2.734  |  27.655 |          |
 | cubeopt10  |  4.125  | 49.592  |         |          |
-| cubeopt20  |  0.705  |  4.167  |         |          |
+| cubeopt20  |  0.705  |  4.167  |  50.452 |          |
 | cubeopt30  |  0.121  |  1.150  |   7.758 |  69.736  |
 | cube48opt1 |  6.977  |         |         |          |
 | cube48opt2 |  2.586  | 17.514  |         |          |
@@ -89,7 +89,7 @@ Please note that the following results are highly dependent on the executing env
 | h48h2      | 118.351 |         |         |          |
 | h48h6      | 143.903 | 136.752 | 137.878 |          |
 | cubeopt10  |  80.814 |         |         |          |
-| cubeopt20  |  98.198 |  91.771 |         |          |
+| cubeopt20  |  98.198 |  91.771 |  88.475 |          |
 | cubeopt30  | 106.758 | 105.099 |  99.448 |  101.621 |
 | cube48opt1 |  46.721 |         |         |          |
 | cube48opt2 |  53.585 |         |         |          |
