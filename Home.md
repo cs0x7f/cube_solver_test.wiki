@@ -1,36 +1,39 @@
+# Space-node product
 
-# Pruning table size
+Pruning table size * number of nodes visited, less is better.
 
-| Solver     | Size/MB |
-|------------|---------|
-| nxopt11    | 20.3366 |
-| nxopt21    | 325.386 |
-| nxopt31    | 2603.08 |
-| vcube104   | 20.3366 |
-| vcube108   | 325.386 |
-| vcube112   | 2603.08 |
-| reid       | 35.2271 * 2 |
-| kocpy      | 833.172 |
-| 3Color835M | 1043.65 |
-| 3ColorOpt  | 2959.11 |
-| h48h0      | 29.3918 + 59.9050 |
-| h48h1      | 58.7837 + 59.9050 |
-| h48h2      | 117.567 + 59.9050 |
-| h48h6      | 1881.07 + 59.9050 |
-| cubeopt10  | 20.3366 |
-| cubeopt20  | 325.386 |
-| cubeopt30  | 2603.08 |
-| cube48opt1 | 30.4012 |
-| cube48opt2 | 121.605 |
-| cube48opt6 | 1945.68 |
-| cube48opt7 | 3891.36 |
-| cubenp10   | 23.5438 |
-| cubenp20   | 376.700 |
-| cubenp30   | 3013.60 |
+Average of 100 solves, in units of 1e12 Bytes (1TB).
 
+| Solver     | Table size/MB     |  15f  |  16f   |   17f   |   inf   |
+|------------|-------------------|-------|--------|---------|---------|
+| nxopt11    | 20.3366           | 0.085 |  1.030 |         |         |
+| nxopt21    | 325.386           | 0.147 |  1.367 |         |         |
+| nxopt31    | 2603.08           | 0.315 |  2.246 |  20.307 | 183.431 |
+| vcube104   | 20.3366           | 0.087 |        |         |         |
+| vcube108   | 325.386           | 0.140 |  1.398 |         |         |
+| vcube112   | 2603.08           | 0.279 |  2.306 |  20.400 | 182.078 |
+| reid       | 35.2271 * 2       | 0.907 |        |         |         |
+| kocpy      | 833.172           | 0.916 | 11.057 | 110.312 |         |
+| 3Color835M | 1043.65           | 1.514 | 15.561 |         |         |
+| 3ColorOpt  | 2959.11           | 1.497 | 14.085 | 138.270 |         |
+| h48h0      | 29.3918 + 59.9050 | 1.218 |        |                   |
+| h48h1      | 58.7837 + 59.9050 | 0.811 |  9.543 |         |         |
+| h48h2      | 117.567 + 59.9050 | 0.598 |  6.990 |         |         |
+| h48h6      | 1881.07 + 59.9050 | 0.483 |  5.307 |  53.678 |         |
+| cubeopt10  | 20.3366           | 0.084 |  1.009 |         |         |
+| cubeopt20  | 325.386           | 0.229 |  1.356 |         |         |
+| cubeopt30  | 2603.08           | 0.315 |  2.994 |  20.195 | 181.528 |
+| cube48opt1 | 30.4012           | 0.212 |        |         |         |
+| cube48opt2 | 121.605           | 0.314 |  2.130 |         |         |
+| cube48opt6 | 1945.68           | 0.374 |  3.701 |  24.430 | 205.649 |
+| cube48opt7 | 3891.36           | 0.397 |  3.798 |  25.667 | 208.659 |
+| cubenp10   | 23.5438           | 0.061 |  0.779 |         |         |
+| cubenp20   | 376.700           | 0.171 |  1.070 |  12.544 |         |
+| cubenp30   | 3013.60           | 0.238 |  2.251 |  15.439 | 137.306 |
+                         
 # Number of nodes visited
 
-Average of 100 solves, in units of 1 million.
+Average of 100 solves, in units of 1 million, less is better.
 
 "X-move" denotes random-move scramble of specific number of moves, "inf-move" denotes random-state scramble.
 
@@ -63,7 +66,7 @@ Average of 100 solves, in units of 1 million.
 
 # Single-thread average time per node
 
-Average of 100 solves, in units of 1 nanosecond.
+Average of 100 solves, in units of 1 nanosecond, less is better.
 
 Please note that the following results are highly dependent on the executing environment.
 
