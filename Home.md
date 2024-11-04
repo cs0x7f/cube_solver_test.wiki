@@ -11,6 +11,7 @@
 | vcube112   | 2603.08 |
 | reid       | 35.2271 * 2 |
 | kocpy      | 833.172 |
+| 3ColorCube | 2959.11 |
 | h48h0      | 29.3918 + 59.9050 |
 | h48h1      | 58.7837 + 59.9050 |
 | h48h2      | 117.567 + 59.9050 |
@@ -42,6 +43,7 @@ Average of 100 solves, in units of 1 million.
 | vcube112   |  0.107  |  0.886  |   7.837 |  69.947  |
 | reid       | 12.877  |         |         |          |
 | kocpy      |  1.100  | 13.271  | 132.400 |          |
+| 3ColorCube |  0.506  |  4.760  |  46.727 |          |
 | h48h0      | 13.645  |         |         |          |
 | h48h1      |  6.836  | 80.400  |         |          |
 | h48h2      |  3.371  | 39.384  |         |          |
@@ -75,6 +77,7 @@ Please note that the following results are highly dependent on the executing env
 | vcube112   | 183.137 | 150.037 | 143.185 |  145.752 |
 | reid       |  61.377 |         |         |          |
 | kocpy      | 332.935 |         |         |          |
+| 3ColorCube |         |         |         |          |
 | h48h0      | 112.491 |         |         |          |
 | h48h1      | 116.153 |         |         |          |
 | h48h2      | 118.351 |         |         |          |
