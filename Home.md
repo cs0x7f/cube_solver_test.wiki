@@ -2,12 +2,12 @@
 
 Pruning table size * number of nodes visited, less is better.
 
-Average of 100 solves, in units of 1e12 Bytes (1TB).
+Average of 100 solves, in units of 1e15 Bytes (1PB).
 
 | Solver     | Table size/MB     |  15f  |  16f   |   17f   |   inf   |
 |------------|-------------------|-------|--------|---------|---------|
 | nxopt11    | 20.3366           | 0.085 |  1.030 |         |         |
-| nxopt21    | 325.386           | 0.147 |  1.367 |         |         |
+| nxopt21    | 325.386           | 0.147 |  1.367 |  16.563 |         |
 | nxopt31    | 2603.08           | 0.315 |  2.246 |  20.307 | 183.431 |
 | vcube104   | 20.3366           | 0.087 |        |         |         |
 | vcube108   | 325.386           | 0.140 |  1.398 |         |         |
@@ -40,7 +40,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | Solver     | 15-move | 16-move | 17-move | inf-move |
 |------------|---------|---------|---------|----------|
 | nxopt11    |  4.180  | 50.627  |         |          |
-| nxopt21    |  0.451  |  4.200  |         |          |
+| nxopt21    |  0.451  |  4.200  |  50.902 |          |
 | nxopt31    |  0.121  |  0.863  |   7.801 |  70.467  |
 | vcube104   |  4.295  |         |         |          |
 | vcube108   |  0.431  |  4.297  |         |          |
@@ -75,7 +75,7 @@ Please note that the following results are highly dependent on the executing env
 | Solver     | 15-move | 16-move | 17-move | inf-move |
 |------------|---------|---------|---------|----------|
 | nxopt11    | 139.539 |         |         |          |
-| nxopt21    | 185.758 | 176.827 |         |          |
+| nxopt21    | 185.758 | 176.827 | 173.381 |          |
 | nxopt31    | 225.167 | 201.615 | 191.337 |  201.617 |
 | vcube104   |  93.216 |         |         |          |
 | vcube108   | 131.679 | 128.264 |         |          |
