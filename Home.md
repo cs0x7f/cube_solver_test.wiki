@@ -12,7 +12,7 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | vcube104   | 20.3366           | 0.087 |        |         |         |
 | vcube108   | 325.386           | 0.140 |  1.398 |  17.019 |         |
 | vcube112   | 2603.08           | 0.279 |  2.306 |  20.400 | 182.078 |
-| reid       | 35.2271 * 2       | 0.907 |        |         |         |
+| reid       | 35.2271 * 2       | 0.907 | 11.360 |         |         |
 | kocpy      | 833.172           | 0.916 | 11.057 | 110.312 |         |
 | 3Color835M | 1043.65           | 1.514 | 15.561 |         |         |
 | 3ColorOpt  | 2959.11           | 1.497 | 14.085 | 138.270 |         |
@@ -23,7 +23,7 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | cubeopt10  | 20.3366           | 0.084 |  1.009 |         |         |
 | cubeopt20  | 325.386           | 0.229 |  1.356 |  16.416 |         |
 | cubeopt30  | 2603.08           | 0.315 |  2.994 |  20.195 | 181.528 |
-| cube48opt1 | 30.4012           | 0.212 |        |         |         |
+| cube48opt1 | 30.4012           | 0.212 |  1.508 |         |         |
 | cube48opt2 | 121.605           | 0.314 |  2.130 |         |         |
 | cube48opt6 | 1945.68           | 0.374 |  3.701 |  24.430 | 205.649 |
 | cube48opt7 | 3891.36           | 0.397 |  3.798 |  25.667 | 208.659 |
@@ -45,7 +45,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | vcube104   |  4.295  |         |         |          |
 | vcube108   |  0.431  |  4.297  |  52.306 |          |
 | vcube112   |  0.107  |  0.886  |   7.837 |  69.947  |
-| reid       | 12.877  |         |         |          |
+| reid       | 12.877  | 161.25  |         |          |
 | kocpy      |  1.100  | 13.271  | 132.400 |          |
 | 3Color835M |  1.451  | 14.910  |         |          |
 | 3ColorOpt  |  0.506  |  4.760  |  46.727 |          |
@@ -56,7 +56,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | cubeopt10  |  4.125  | 49.592  |         |          |
 | cubeopt20  |  0.705  |  4.167  |  50.452 |          |
 | cubeopt30  |  0.121  |  1.150  |   7.758 |  69.736  |
-| cube48opt1 |  6.977  |         |         |          |
+| cube48opt1 |  6.977  | 80.248  |         |          |
 | cube48opt2 |  2.586  | 17.514  |         |          |
 | cube48opt6 |  0.192  |  1.902  |  12.556 | 105.695  |
 | cube48opt7 |  0.102  |  0.976  |   6.596 |  53.621  |
@@ -80,7 +80,7 @@ Please note that the following results are highly dependent on the executing env
 | vcube104   |  93.216 |         |         |          |
 | vcube108   | 131.679 | 128.264 | 126.622 |          |
 | vcube112   | 183.137 | 150.037 | 143.185 |  145.752 |
-| reid       |  61.377 |         |         |          |
+| reid       |  61.377 |  62.623 |         |          |
 | kocpy      | 332.935 |         |         |          |
 | 3Color835M |         |         |         |          |
 | 3ColorOpt  |         |         |         |          |
@@ -91,8 +91,8 @@ Please note that the following results are highly dependent on the executing env
 | cubeopt10  |  80.814 |         |         |          |
 | cubeopt20  |  98.198 |  91.771 |  88.475 |          |
 | cubeopt30  | 106.758 | 105.099 |  99.448 |  101.621 |
-| cube48opt1 |  46.721 |         |         |          |
-| cube48opt2 |  53.585 |         |         |          |
+| cube48opt1 |  46.721 |  44.572 |         |          |
+| cube48opt2 |  53.585 |  52.058 |         |          |
 | cube48opt6 |  58.653 |  59.028 |  55.392 |   55.650 |
 | cube48opt7 |  67.161 |  69.245 |  66.025 |   64.136 |
 | cubenp10   | 161.004 |         |         |          |
