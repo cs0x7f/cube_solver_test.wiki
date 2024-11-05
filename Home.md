@@ -27,10 +27,10 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | cube48opt2 | 121.605           | 0.314 |  2.130 |         |         |
 | cube48opt6 | 1945.68           | 0.374 |  3.701 |  24.430 | 205.649 |
 | cube48opt7 | 3891.36           | 0.397 |  3.798 |  25.667 | 208.659 |
-| cubenp10   | 23.5438           | 0.061 |  0.779 |         |         |
-| cubenp20   | 376.700           | 0.171 |  1.070 |  12.544 |         |
-| cubenp30   | 3013.60           | 0.238 |  2.251 |  15.439 | 137.306 |
-                         
+| cubenp10   | 23.5438           | 0.059 |  0.702 |         |         |
+| cubenp20   | 376.700           | 0.157 |  0.926 |  10.977 |         |
+| cubenp30   | 3013.60           | 0.217 |  2.055 |  14.405 | 124.696 |
+
 # Number of nodes visited
 
 Average of 100 solves, in units of 1 million, less is better.
@@ -60,9 +60,9 @@ Average of 100 solves, in units of 1 million, less is better.
 | cube48opt2 |  2.586  | 17.514  |         |          |
 | cube48opt6 |  0.192  |  1.902  |  12.556 | 105.695  |
 | cube48opt7 |  0.102  |  0.976  |   6.596 |  53.621  |
-| cubenp10   |  2.604  | 33.090  |         |          |
-| cubenp20   |  0.455  |  2.841  |  33.299 |          |
-| cubenp30   |  0.079  |  0.747  |   5.123 |  45.562  |
+| cubenp10   |  2.505  | 29.817  |         |          |
+| cubenp20   |  0.418  |  2.459  |  29.140 |          |
+| cubenp30   |  0.072  |  0.682  |   4.780 |  41.378  |
 
 # Single-thread average time per node
 
@@ -95,6 +95,6 @@ Please note that the following results are highly dependent on the executing env
 | cube48opt2 |  53.585 |  52.058 |         |          |
 | cube48opt6 |  58.653 |  59.028 |  55.392 |   55.650 |
 | cube48opt7 |  67.161 |  69.245 |  66.025 |   64.136 |
-| cubenp10   | 161.004 |         |         |          |
-| cubenp20   | 187.639 | 170.481 |         |          |
-| cubenp30   | 196.371 | 194.563 | 184.437 |  192.834 |
+| cubenp10   | 139.656 | 138.462 |         |          |
+| cubenp20   | 158.640 | 148.907 | 145.633 |          |
+| cubenp30   | 161.857 | 167.441 | 158.515 |  159.037 |
