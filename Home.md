@@ -64,13 +64,13 @@ Average of 100 solves, in units of 1 million, less is better.
 | cubenp20   |  0.418  |  2.459  |  29.140 |          |
 | cubenp30   |  0.072  |  0.682  |   4.780 |  41.378  |
 
-# Single-thread average time per node
+# Average time per node
 
 Average of 100 solves, in units of 1 nanosecond, less is better.
 
 Please note that the following results are highly dependent on the executing environment.
 
-## Intel Core i7-10750H
+## Intel Core i7-10750H (6-core 12-thread)
 
 | Solver     | 15-move | 16-move | 17-move | inf-move |
 |------------|---------|---------|---------|----------|
@@ -98,3 +98,11 @@ Please note that the following results are highly dependent on the executing env
 | cubenp10   | 139.656 | 138.462 |         |          |
 | cubenp20   | 158.640 | 148.907 | 145.633 |          |
 | cubenp30   | 161.857 | 167.441 | 158.515 |  159.037 |
+| nxopt31*   |         |         |         |   23.582 |
+| vcube112*  |         |         |         |   19.647 |
+| h48h6*     |         |         |         |   18.612 |
+| cubeopt30* |         |         |         |   16.589 |
+| cube48opt6*|         |         |         |    9.548 |
+| cubenp30*  |         |         |         |   25.226 |
+
+*: 12-thread, otherwise, single-thread
