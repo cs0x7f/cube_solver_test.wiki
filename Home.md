@@ -9,6 +9,7 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | nxopt11    | 20.3366           | 0.085 |  1.030 |         |         |
 | nxopt21    | 325.386           | 0.147 |  1.367 |  16.563 |         |
 | nxopt31    | 2603.08           | 0.315 |  2.246 |  20.307 | 183.431 |
+| nxopt22    | 7809.26           | 0.664 |  2.936 |  28.020 | 216.542 |
 | vcube104   | 20.3366           | 0.087 |  1.028 |         |         |
 | vcube108   | 325.386           | 0.140 |  1.398 |  17.019 |         |
 | vcube112   | 2603.08           | 0.279 |  2.306 |  20.400 | 182.078 |
@@ -48,6 +49,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | nxopt11    |  4.180  | 50.627  |         |          |
 | nxopt21    |  0.451  |  4.200  |  50.902 |          |
 | nxopt31    |  0.121  |  0.863  |   7.801 |  70.467  |
+| nxopt22    |  0.085  |  0.376  |   3.588 |  27.729  |
 | vcube104   |  4.295  | 50.568  |         |          |
 | vcube108   |  0.431  |  4.297  |  52.306 |          |
 | vcube112   |  0.107  |  0.886  |   7.837 |  69.947  |
@@ -89,6 +91,7 @@ Please note that the following results are highly dependent on the executing env
 | nxopt11    | 139.539 |         |         |          |
 | nxopt21    | 185.758 | 176.827 | 173.381 |          |
 | nxopt31    | 225.167 | 201.615 | 191.337 |  201.617 |
+| nxopt22    | 282.246 | 270.800 | 269.386 |  269.140 |
 | vcube104   |  93.216 |  89.018 |         |          |
 | vcube108   | 131.679 | 128.264 | 126.622 |          |
 | vcube112   | 183.137 | 150.037 | 143.185 |  145.752 |
@@ -111,10 +114,12 @@ Please note that the following results are highly dependent on the executing env
 | cubenp20   | 158.640 | 148.907 | 145.633 |          |
 | cubenp30   | 161.857 | 167.441 | 158.515 |  159.037 |
 | nxopt31*   |         |         |         |   23.582 |
+| nxopt22*   |         |         |         |   32.687 |
 | vcube112*  |         |         |         |   19.647 |
 | h48h6*     |         |         |         |   18.612 |
 | cubeopt30* |         |         |         |   16.589 |
 | cube48opt6*|         |         |         |    9.548 |
+| cube48opt7*|         |         |         |   10.272 |
 | cubenp30*  |         |         |         |   25.226 |
 
 *: 12-thread, otherwise, single-thread
