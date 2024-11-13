@@ -33,6 +33,7 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | cube48opt5 | 972.840           | 0.356 |  3.603 |  23.323 |         |
 | cube48opt6 | 1945.68           | 0.373 |  3.702 |  23.488 | 198.050 |
 | cube48opt7 | 3891.36           | 0.396 |  3.797 |  24.336 | 200.222 |
+| cube48opt8 | 7782.72           | 0.444 |  3.993 |  42.159 | 204.763 |
 | cubenp10   | 22.7620           | 0.053 |  0.631 |         |         |
 | cubenp01   | 99.5841           | 0.112 |  1.328 |  15.084 |         |
 | cubenp20   | 364.193           | 0.152 |  0.880 |  10.158 |         |
@@ -73,6 +74,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | cube48opt5 |  0.366  |  3.704  |  23.975 |          |
 | cube48opt6 |  0.192  |  1.903  |  12.072 | 101.790  |
 | cube48opt7 |  0.102  |  0.976  |   6.254 |  51.453  |
+| cube48opt8 |  0.057  |  0.513  |   5.417 |  26.310  |
 | cubenp10   |  2.329  | 27.741  |         |          |
 | cubenp01   |  1.130  | 13.336  | 151.479 |          |
 | cubenp20   |  0.418  |  2.417  |  27.893 |          |
@@ -110,6 +112,7 @@ Please note that the following results are highly dependent on the executing env
 | cube48opt2 |  53.585 |  52.058 |         |          |
 | cube48opt6 |  58.653 |  59.028 |  55.392 |   55.650 |
 | cube48opt7 |  67.161 |  69.245 |  66.025 |   64.136 |
+| cube48opt8 |  76.337 |  73.434 |  73.832 |   73.117 |
 | cubenp10   | 139.656 | 138.462 |         |          |
 | cubenp20   | 158.640 | 148.907 | 145.633 |          |
 | cubenp30   | 161.857 | 167.441 | 158.515 |  159.037 |
@@ -120,6 +123,7 @@ Please note that the following results are highly dependent on the executing env
 | cubeopt30* |         |         |         |   16.589 |
 | cube48opt6*|         |         |         |    9.548 |
 | cube48opt7*|         |         |         |   10.272 |
+| cube48opt8*|         |         |         |   11.204 |
 | cubenp30*  |         |         |         |   25.226 |
 
 *: 12-thread, otherwise, single-thread
