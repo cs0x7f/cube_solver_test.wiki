@@ -142,3 +142,14 @@ Single-thread results (ns/node)
 | cube48opt8*|  10.734  |  0.272 |      2.117      |
 | cubenp30*  |  25.410  |  0.998 |      2.908      |
 
+## Apple M1 Pro (10-core)
+
+10-thread results
+
+| Solver     |  ns/node | time/s | time*space/s/GB |
+|------------|----------|--------|-----------------|
+| nxopt31*   |  25.367  |  1.788 |      4.654      |
+| nxopt22*   |  30.026  |  0.833 |      6.505      |
+| cubeopt30* |  14.149  |  0.958 |      2.494      |
+| cube48opt6*|   8.427  |  0.861 |      1.675      |
+| cubenp30*  |  20.401  |  0.802 |      2.337      |
