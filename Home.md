@@ -1,3 +1,16 @@
+# Solvers
+
+| Solver                                                                             | Language | Variations |
+|------------------------------------------------------------------------------------|----------|----------------|
+| [nxopt](https://github.com/rokicki/cube20src)                                      |   c++    | nxopt11, nxopt21, nxopt31, nxopt22 |
+| [vcube](https://github.com/Voltara/vcube/)                                         |   c++    | vcube104, vcube108, vcube112, vcube208, vcube308 |
+| [reid's optimal solver](https://www.cflmath.com/Rubik/optimal_solver.html)         |    c     | reid           |
+| [Kociemba's optimal solver](https://github.com/hkociemba/RubiksCube-OptimalSolver) |  python  | kocpy          |
+| [Cube Explorer](https://kociemba.org/cube.htm)                                     |  pascal  | kocCEhuge      |
+| [3ColorCube](https://github.com/mfeather1/3ColorCube)                              |javascript| 3Color835M, 3ColorOpt |
+| [h48](https://github.com/sebastianotronto/h48)                                     |    c     | h48h0, h48h1, h48h2, h48h6 |
+| cubeopt                                                                            |   c++    | cubeopt, cube48opt, cubenp |
+
 # Space-node product
 
 Pruning table size * number of nodes visited, less is better.
