@@ -8,6 +8,7 @@
 | [Kociemba's optimal solver](https://github.com/hkociemba/RubiksCube-OptimalSolver) |  python  | kocpy                                            |
 | [Cube Explorer](https://kociemba.org/cube.htm)                                     |  pascal  | CE, CEhuge                                       |
 | [3ColorCube](https://github.com/mfeather1/3ColorCube)                              |javascript| 3Color835M, 3ColorOpt                            |
+| [stickersolve](https://github.com/TAR-ALEX/stickersolve)                           |   c++    | sticker                                          |
 | [h48](https://github.com/sebastianotronto/h48)                                     |    c     | h48h0, h48h1, h48h2, h48h6                       |
 | [cubeopt](https://github.com/cs0x7f/cubeopt)                                       |   c++    | cubeopt, cube48opt, cubenp                       |
 
@@ -34,6 +35,7 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | CEhuge     | 1972.71           | 0.509 |  6.269 |  63.334 | 436.803 |
 | 3Color835M | 1043.65           | 1.514 | 15.561 | 163.006 |         |
 | 3ColorOpt  | 2959.11           | 1.497 | 14.085 | 138.270 | 763.862 |
+| sticker    | 12884.9           | 7.524 | 52.351 | 508.051 |         |
 | h48h0      | 29.3918 + 59.9050 | 1.218 | 14.502 |         |         |
 | h48h1      | 58.7837 + 59.9050 | 0.811 |  9.543 |         |         |
 | h48h2      | 117.567 + 59.9050 | 0.598 |  6.990 |  74.452 |         |
@@ -80,6 +82,7 @@ Average of 100 solves, in units of 1 million, less is better.
 | CEhuge     |  0.258  |  3.178  |  32.105 | 221.423  |
 | 3Color835M |  1.451  | 14.910  | 156.188 |          |
 | 3ColorOpt  |  0.506  |  4.760  |  46.727 | 258.139  |
+| sticker    |  0.584  |  4.063  |  39.430 |          |
 | h48h0      | 13.645  | 162.41  |         |          |
 | h48h1      |  6.836  | 80.400  |         |          |
 | h48h2      |  3.371  | 39.384  | 419.518 |          |
