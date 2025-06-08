@@ -7,6 +7,7 @@
 | [reid's optimal solver](https://www.cflmath.com/Rubik/optimal_solver.html)         |    c     | reid                                             |
 | [Kociemba's optimal solver](https://github.com/hkociemba/RubiksCube-OptimalSolver) |  python  | kocpy                                            |
 | [Cube Explorer](https://kociemba.org/cube.htm)                                     |  pascal  | CE, CEhuge                                       |
+| Open Source [Cube Explorer](https://github.com/cs0x7f/CubeExplorer/tree/fpc)       |  pascal  | kocce0, kocce1, kocce2                           |
 | [3ColorCube](https://github.com/mfeather1/3ColorCube)                              |javascript| 3Color835M, 3ColorOpt                            |
 | [stickersolve](https://github.com/TAR-ALEX/stickersolve)                           |   c++    | sticker                                          |
 | [h48](https://github.com/sebastianotronto/h48)                                     |    c     | h48h0, h48h1, h48h2, h48h6                       |
@@ -31,6 +32,9 @@ Average of 100 solves, in units of 1e15 Bytes (1PB).
 | vcube308   | 22777.0           | 0.501 |  3.439 |  28.038 | 221.597 |
 | reid       | 35.2271 * 2       | 0.907 | 11.360 |  95.391 |         |
 | kocpy      | 833.172           | 0.916 | 11.057 | 110.312 |         |
+| kocce0     | 28.1816           | 0.166 |        |         |         |
+| kocce1     | 705.886           | 0.514 |  6.263 |         |         |
+| kocce2     | 1972.71           | 0.532 |  6.269 |  63.334 |         |
 | CE         | 28.1816           | 0.169 |  2.021 |  20.483 |         |
 | CEhuge     | 1972.71           | 0.509 |  6.269 |  63.334 | 436.803 |
 | 3Color835M | 1043.65           | 1.514 | 15.561 | 163.006 |         |
@@ -81,6 +85,9 @@ Average of 100 solves, in units of 1 million, less is better.
 | vcube308   |  0.022  |  0.151  |   1.231 |   9.729  |
 | reid       | 12.877  | 161.25  |1353.948 |          |
 | kocpy      |  1.100  | 13.271  | 132.400 |          |
+| kocce0     |  5.899  |         |         |          |
+| kocce1     |  0.729  |  8.873  |         |          |
+| kocce2     |  0.270  |  3.178  |  32.105 |          |
 | CE         |  6.004  | 71.721  | 726.827 |          |
 | CEhuge     |  0.258  |  3.178  |  32.105 | 221.423  |
 | 3Color835M |  1.451  | 14.910  | 156.188 |          |
@@ -134,6 +141,9 @@ Single-thread results (ns/node)
 | vcube208   | 244.820 | 216.474 | 207.608 |  208.546 |
 | reid       |  61.377 |  62.623 |         |          |
 | kocpy      | 332.935 |         |         |          |
+| kocce0     | 110.500 |         |         |          |
+| kocce1     | 212.563 | 212.754 |         |          |
+| kocce2     | 164.995 | 172.858 | 162.854 |          |
 | h48h0      | 112.491 |         |         |          |
 | h48h1      | 116.153 |         |         |          |
 | h48h2      | 118.351 |         |         |          |
