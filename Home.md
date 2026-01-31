@@ -152,6 +152,7 @@ Single-thread results
 | cube48opt6 |   40.43 |   4.112  |  8.001 |
 | cube48opt7 |   41.02 |   2.104  |  8.188 |
 | cube48opt8 |   46.45 |   1.178  |  9.164 |
+| cubenp30   |  106.40 |   4.180  | 12.152 |
 
 12-thread results
 
@@ -170,3 +171,4 @@ Single-thread results
 | cube48opt6 |   6.852 |   0.697  |  1.356 |
 | cube48opt7 |   6.927 |   0.355  |  1.383 |
 | cube48opt8 |   6.788 |   0.172  |  1.339 |
+| cubenp30   |  17.040 |   0.669  |  1.946 |
